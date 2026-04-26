@@ -1,0 +1,32 @@
+{
+  "name": "Anthonino's Taverna",
+  "tagline": "Authentic Italian flavors served with St. Louis warmth",
+  "about": "Welcome to Anthonino's Taverna, your cozy corner for a true taste of Italy right here in St. Louis. We're a family-owned spot passionate about bringing you classic dishes made with love and the freshest ingredients. From hearty pasta to delicious pizzas, every meal is crafted to feel like home. We love being a part of this vibrant neighborhood and look forward to sharing our table with you.",
+  "services": [
+    {
+      "name": "Authentic Italian Cuisine",
+      "description": "Savor traditional pasta, pizzas, and entrees prepared with authentic Italian recipes and quality ingredients."
+    },
+    {
+      "name": "Cozy Dining Experience",
+      "description": "Enjoy a warm, family-friendly atmosphere perfect for casual dinners, date nights, or gatherings with loved ones."
+    },
+    {
+      "name": "Daily Specials",
+      "description": "Discover exciting new flavors with our ever-changing daily specials, featuring seasonal ingredients and chef's creations."
+    }
+  ],
+  "phone": "+1-314-773-4455",
+  "address": "2225 Macklind Avenue, 63110",
+  "city": "St. Louis",
+  "state": "MO",
+  "zip": "63110",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#7a3402",
+    "accent": "#c03660"
+  },
+  "recommended_domain": "anthoninostaverna.us",
+  "template": "bold"
+}
